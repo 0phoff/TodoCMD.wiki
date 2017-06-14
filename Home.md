@@ -13,7 +13,7 @@ This wiki is here to explain the nitty-gritty of this application and all its li
   - [[Contributing|Coding Guidelines]]
 
 I really hope you like this application!  
-Feel free to give feedback, report issues and ask for pull requests!
+Feel free to give feedback, report issues and send pull requests!
 
 ~ 0phoff
 
