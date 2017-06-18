@@ -4,7 +4,7 @@
 
 ---
 
-This page will explain all the different commands and there flags.
+This page will explain all the different commands and their flags.
 You can always add the -h (--help) flag to a certain command in the application to get a brief summary of how it works!
 
 This CLI has a few settings, which are stored in a directory. The directory and the config.json settings will be created the first time you run the application.
@@ -78,7 +78,7 @@ _-n, --number_
 This flag is used to indicate where the new item should be inserted in the list. This index starts counting at 1.
 
 __todo rm [regexp]__  
-This command will remove an item from a list. If the regular expression matches multiple items, or if no arguments are given, the user will be given a listing of the items to pick which ones to remove.
+This command will remove an item from a list. If the regular expression matches multiple items, or if no arguments are given, the user will be given a listing to pick what items to remove.
 
 _-l, --list <regexp>_  
 This flag is used to indicate from which list the item needs to be removed. It will only match the regular expression against the titles of the lists.
@@ -122,9 +122,9 @@ Here follows a quick summary of all the settings inside of the config.json file.
 
 ## Tips & Tricks
 To end this page, we will share some tips and tricks that we commonly use.
-  - __Beware with special characters in your regular expressions!__  
+  - __Beware of special characters in your regular expressions!__  
     special characters like ( ) / \ | # need to be escaped. Another option is to quote your entire regular expression.
-  - __Beware spaces in a regular expression!__  
+  - __Beware of spaces in a regular expression!__  
     Spaces in your regular expressions cause the application to treat them as seperate arguments. These arguments will be combined with the following regexp code _(.|\n)+_ which basically means any character one or multiple times. While this will usually reflect in the correct behaviour, it might sometimes give unwanted results. If you want a real space in your expression, escape it or put your entire expression around quotes.
   - __todo ls .__  
     This command will show all the lists with their items. Pretty handy for an overview of your project!
