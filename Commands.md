@@ -126,5 +126,11 @@ To end this page, we will share some tips and tricks that we commonly use.
     Spaces in your regular expressions cause the application to treat them as seperate arguments. These arguments will be combined with the following regexp code _(.|\n)+_ which basically means any character one or multiple times. While this will usually reflect in the correct behaviour, it might sometimes give unwanted results. If you want a real space in your expression, escape it or put your entire expression inside of quotes.
   - __todo ls .__  
     This command will show all the lists with their items. Pretty handy for an overview of your project!
-  - __Searching hidden files__  
-  If the application cannot find the filename you specified, it will try to search for the hidden variant _.filename_. This can be handy if you do not want your file to be cluttering your ls calls. Just name it .TODO.md and you can use it as normal!
+  - __filename__  
+    If the application cannot find the filename you specified, it will try to search for a few variants of that name:
+    * filename
+    * filename.md
+    * .filename
+    * .filename.md
+  - __Auto global file__  
+    If the file cannot be found in the current working directory, the application will automatically search for a global file with the same name.
