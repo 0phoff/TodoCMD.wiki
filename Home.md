@@ -17,8 +17,6 @@ Feel free to give feedback, report issues and send pull requests!
 
 ~ 0phoff
 
----
-
 ## Basic workflow
 While this application is not really complicated, there might be a few things that can be confusing for new people.  
 This application will create markdown formatted TODO files. In these files you can have multiple lists. Each list can then have TODO items, which can be checked or unchecked.
