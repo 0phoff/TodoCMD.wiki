@@ -12,8 +12,6 @@ This CLI has a few settings, which are stored in a directory. The directory and 
   - Mac     : HOME/Library/Preferences/todocmd
   - Windows : APPDATA/todocmd
 
----
-
 ## Global flags
 Before we start explaining all the commands, we will list all the global flags that can be used with any of the commands.
 
