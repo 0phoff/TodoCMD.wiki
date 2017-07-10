@@ -9,7 +9,7 @@ You can always add the -h (--help) flag to a certain command in the application 
 
 This CLI has a few settings, which are stored in a directory. The directory and the config.json settings will be created the first time you run the application.
   - Linux   : HOME/.config/todocmd
-  - Mac     : HOME/.config/todocmd
+  - Mac     : HOME/Library/Preferences/todocmd
   - Windows : APPDATA/todocmd
 
 ---
@@ -31,7 +31,7 @@ This flag is used to get a brief summary of a certain command and a list of all 
 Here follows a list of all the commands this application offers.
 
 __todo__  
-~~This command will open the TUI~~ (Not yet done, planned for V2.0.0)
+~~This command will open the TUI~~ (Not yet done, planned for V3.0.0)
 
 __todo new [filename]__  
 This command will create a new TODO file. You will be prompted to give a title and a description for your project. If no filename is given (either with -f or just after the command), it will use the _defaultFileName_ from the settings.
