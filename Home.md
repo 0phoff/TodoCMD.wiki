@@ -10,7 +10,7 @@ Because we all know there is nothing more satisfying than ticking things of your
 This wiki is here to explain the nitty-gritty of this application and all its little quirks.
 
   - [[Usage|Commands]]
-  - [[Contributing|Coding Guidelines]]
+  - [[Contributing|Contributing]]
 
 I really hope you like this application!  
 Feel free to give feedback, report issues and send pull requests!
