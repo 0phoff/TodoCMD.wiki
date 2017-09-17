@@ -46,6 +46,12 @@ Used with the regexp mode. This flag will cause the regular expression to only b
 _-i, --interactive_  
 When using this flag, the user will be presented with a listing of all the lists in the TODO file. The user can then select a list and the application will display it together with all its items.
 
+_-v, --checked_  
+Used with regex mode. When this flag is used, only the checked items will be displayed.
+
+_-x, --unchecked_  
+Used with regex mode. When this flag is used, only the unchecked items will be displayed.
+
 __todo list add [title]__  
 _todo ls add_  
 This command will add a list to the TODO file. The user will be prompted to give an input and a description for the list. If a title was given through the command line, it will be suggested as a title to the user.
@@ -61,6 +67,9 @@ If the user does not provide an argument, he will simply be provided with a list
 
 _-l, --limit_  
 Used with the regexp mode. This flag will cause the regular expression to only be evaluated against the titles, and not against the descriptions of the lists.
+
+_-a, --all_  
+Used with regexp mode. This flag will cause all the matched lists to be automatically deleted.
 
 __todo add [item]__  
 This command will add an item to a list. The user will be able to pick the list from a listing.  
@@ -83,6 +92,9 @@ This flag is used to indicate from which list the item needs to be removed. It w
 
 _-L, --List <regexp>_  
 This flag is used to indicate from which list the item needs to be removed. It will match the regular expression against the titles and descriptions of the lists.
+
+_-a, --all_  
+When this flag is used, all matched items will be removed, without asking the user to choose.
 
 __todo check [regexp]__  
 _todo v_  
